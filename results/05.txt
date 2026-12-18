@@ -1,0 +1,108 @@
+Вибрано статей: 30, слів в анотації: від 293 до 324
+
+Статистика чанків:
+Fixed-size (50 слів, overlap 10): чанків 240, слів у чанку: середнє 46.4, мін 13, макс 50
+   без кінцевої пунктуації: 204 (85%), після першого з малої літери: 193 (80%)
+Semantic (до 50 слів): чанків 238, слів у чанку: середнє 38.0, мін 13, макс 104
+   без кінцевої пунктуації: 0 (0%), після першого з малої літери: 0 (0%)
+
+Приклад для першої статті:
+--- fixed ---
+[0] Typed decision models return a probability distribution over options supplied by the caller, and software tends to act on that number as if it were a guarantee. 
+We measure what it licenses, comparing the open-weight Laya, in five checkpoints, with Jev 1.13, available only through an API. A probability licenses
+[1] Jev 1.13, available only through an API. A probability licenses a statement about groups of decisions, not about one decision, and a gate that promises an accuracy among the cases it decides alone keeps that promise only with a lower bound checked on data like its traffic. Across 190 exchangeable
+[2] bound checked on data like its traffic. Across 190 exchangeable evaluations, a threshold chosen by point estimate breaks the promise in 147, Learn then Test keeps it in all of them, and a Beta lower-bound rule decides more items on average than Learn then Test in 128 and fewer in
+--- semantic ---
+[0] Typed decision models return a probability distribution over options supplied by the caller, and software tends to act on that number as if it were a guarantee. 
+We measure what it licenses, comparing the open-weight Laya, in five checkpoints, with Jev 1.13, available only through an API.
+[1] A probability licenses a statement about groups of decisions, not about one decision, and a gate that promises an accuracy among the cases it decides alone keeps
+ that promise only with a lower bound checked on data like its traffic.
+[2] Across 190 exchangeable evaluations, a threshold chosen by point estimate breaks the promise in 147, Learn then Test keeps it in all of them, and a Beta lower-bound rule decides more items on average than Learn then Test in 128 and fewer in none, without its guarantee.
+
+Вплив overlap на кількість чанків (fixed-size, 50 слів):
+   overlap= 0: чанків  193, збережено слів 9042 (1.00x від оригіналу)
+   overlap= 5: чанків  212, збережено слів 9952 (1.10x від оригіналу)
+   overlap=10: чанків  240, збережено слів 11142 (1.23x від оригіналу)
+   overlap=20: чанків  302, збережено слів 14482 (1.60x від оригіналу)
+   overlap=25: чанків  343, збережено слів 16867 (1.87x від оригіналу)
+
+arxiv-chunks-fixed: 240 чанків завантажено
+arxiv-chunks-semantic: 238 чанків завантажено
+
+======================================================================
+Запит: "training neural networks with limited labeled data"
+======================================================================
+--- Fixed-size ---
+1. [score=0.9300] On Learning Causal Structures from Non-Experimental Data without Any Faithfulness Assumption (чанк 1)
+   is no learning algorithm that converges to the truth for all possible CBNs (on the given set of variables). So the convergence property has to be sacrificed for...
+2. [score=0.9266] On the Transfer of Collinearity to Computer Vision (чанк 2)
+   a prototype model to exemplify the principle, then tested it systematically, and benchmarked it in the context of four use cases. Our cases are selected to spaw...
+3. [score=0.9200] Decompose, Don't Expand: Capability-Independent AI Systems by Construction (чанк 4)
+   nine, while the one task that does not decompose, labelling, remains sloped across the same range. Because the task leaves the model, a stock checkpoint suffice...
+4. [score=0.9195] What's color got to do with it? Face recognition in grayscale (чанк 3)
+   grayscale element in the training set impacts the accuracy achieved, and conclude that it does not. We demonstrate that using only grayscale images for both tra...
+5. [score=0.9186] Innovation-Residual Auditing of Autonomous Analysis Agents: Localization, Detection Limits, Error Control, and Identifiability (чанк 7)
+   under two percent, so the dimension of the representation rather than the volume of training data is the binding constraint....
+--- Semantic ---
+1. [score=0.9259] Loop-Count Schedules in Looped Transformers: An Empirical Study (чанк 3)
+   If the sampled range includes R=1, so that some training steps run the block only once and compute the loss on that single pass, the gates collapse to 0.1-0.5 a...
+2. [score=0.9245] On Learning Causal Structures from Non-Experimental Data without Any Faithfulness Assumption (чанк 1)
+   This learning problem is known to be so hard that there is no learning algorithm that converges to the truth for all possible CBNs (on the given set of variable...
+3. [score=0.9230] A List a Model May Read Is Not a Lookup: In-Context Tool Registries Fix Over-Refusal but Not Fabrication (чанк 2)
+   The information is present, legible and declared complete, and the model does not use it for the one operation that requires it. A list a model may read is not ...
+4. [score=0.9203] Confidence Is Not a Promise: A Reference Audit of Typed Decision Models (чанк 4)
+   In four further domains, a fine-tuned Laya needs from 250 to 8,000 labels to be non-inferior to Jev, and does not get there on LIAR2....
+5. [score=0.9188] Decompose, Don't Expand: Capability-Independent AI Systems by Construction (чанк 4)
+   Because the task leaves the model, a stock checkpoint suffices: no task-specific training and no fine-tuning....
+
+======================================================================
+Запит: "experimental results show improvement over state-of-the-art methods"
+======================================================================
+--- Fixed-size ---
+1. [score=0.9311] Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model (чанк 1)
+   our knowledge, it is the first general-purpose model below one billion parameters, with a modern architecture and an Instruct variant, trained from scratch with...
+2. [score=0.9281] On the Transfer of Collinearity to Computer Vision (чанк 2)
+   a prototype model to exemplify the principle, then tested it systematically, and benchmarked it in the context of four use cases. Our cases are selected to spaw...
+3. [score=0.9260] High Performance Software in Multidimensional Reduction Methods for Image Processing with Application to Ancient Manuscripts (чанк 7)
+   programming language and using the GNU (GNUs Not Unix) Scientific Library (GSL) and the OpenCV (OPEN source Computer Vision) computer vision programming library...
+4. [score=0.9239] What's color got to do with it? Face recognition in grayscale (чанк 3)
+   grayscale element in the training set impacts the accuracy achieved, and conclude that it does not. We demonstrate that using only grayscale images for both tra...
+5. [score=0.9234] Loop-Count Schedules in Looped Transformers: An Empirical Study (чанк 4)
+   keeps the strength of a full layer, while the model can still be run at any R from 2 up to twice the largest trained value with validation loss within a few hun...
+--- Semantic ---
+1. [score=0.9415] High Performance Software in Multidimensional Reduction Methods for Image Processing with Application to Ancient Manuscripts (чанк 5)
+   However it is very likely that other approaches will be more suitable in specific circumstance so we would still recommend that a range of these techniques are ...
+2. [score=0.9359] Think Twice: The Metis-1.6 Technical Report (чанк 0)
+   Metis is a bet that better data, better training methods and new architectures can buy what a bigger parameter count cannot, at a fraction of the cost....
+3. [score=0.9337] What's color got to do with it? Face recognition in grayscale (чанк 3)
+   We demonstrate that using only grayscale images for both training and testing achieves accuracy comparable to that achieved using only color images for deeper m...
+4. [score=0.9319] High Performance Software in Multidimensional Reduction Methods for Image Processing with Application to Ancient Manuscripts (чанк 8)
+   For the purposes of comparing the computational times and the image results, a CVA method is also implemented in C programming language and using the GNU (GNUs ...
+5. [score=0.9313] Loop-Count Schedules in Looped Transformers: An Empirical Study (чанк 3)
+   If the sampled range includes R=1, so that some training steps run the block only once and compute the loss on that single pass, the gates collapse to 0.1-0.5 a...
+
+======================================================================
+Запит: "understanding natural language with large pretrained models"
+======================================================================
+--- Fixed-size ---
+1. [score=0.9474] How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models (чанк 0)
+   Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that mode...
+2. [score=0.9330] Think Twice: The Metis-1.6 Technical Report (чанк 0)
+   Metis is a bet that better data, better training methods and new architectures can buy what a bigger parameter count cannot, at a fraction of the cost. Metis-1....
+3. [score=0.9302] Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model (чанк 0)
+   We present Alfa 1, a ~520M-parameter language model trained from scratch (own tokenizer, corpus and recipe, no pre-existing weights) with Spanish as the main la...
+4. [score=0.9239] Think Twice: The Metis-1.6 Technical Report (чанк 7)
+   close with the 10B-token ablations behind MoRE (Mixture of Recursive Experts), the looped architecture of Metis-1.7....
+5. [score=0.9221] GRAFT: Restoring the Missing Sampling Interface in Continuous Diffusion Language Models (чанк 7)
+   from 0.42-0.77x the human rate to 0.82-1.10x, a relative gain of 34-109%, and moves the entire word-frequency profile closer to human on every model tested, by ...
+--- Semantic ---
+1. [score=0.9454] How Much Weight Can Your LLM Bench? Benchmarking Weight-Space Programming on Open Language Models (чанк 0)
+   Large language models (LLMs) are improving rapidly and now solve increasingly complex tasks. However, much of this progress is concentrated in domains that mode...
+2. [score=0.9336] Think Twice: The Metis-1.6 Technical Report (чанк 1)
+   Metis-1.6 is its latest step: two language models built from scratch by a single researcher, Praxis (2.94B parameters, 0.46B active per pass) and Logos (10.23B ...
+3. [score=0.9327] Unsatz: Evaluating Scientific Discovery Without a Given Ansatz (чанк 4)
+   Across 80 systems in 20 domains, nine language models solve between 21% and 60%. On the 64 deterministic systems, the two strongest agents solve 39 and 31, and ...
+4. [score=0.9308] Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model (чанк 0)
+   We present Alfa 1, a ~520M-parameter language model trained from scratch (own tokenizer, corpus and recipe, no pre-existing weights) with Spanish as the main la...
+5. [score=0.9223] Alfa 1: Efficient Pretraining of a Small Bilingual Spanish/English Model (чанк 1)
+   To the best of our knowledge, it is the first general-purpose model below one billion parameters, with a modern architecture and an Instruct variant, trained fr...

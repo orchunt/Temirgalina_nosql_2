@@ -1,0 +1,62 @@
+BERT fine-tuning
+BM25
+15.4181 IsoBN: Fine-Tuning BERT with Isotropic Batch Normalization
+15.3433 On the Evolution of Syntactic Information Encoded by BERT's Contextualized Representations
+14.2031 gaBERT -- an Irish Language Model
+13.3038 FastBERT: a Self-distilling BERT with Adaptive Inference Time
+12.8067 Monarch: Expressive Structured Matrices for Efficient and Accurate Training
+Pinecone (cosine)
+0.9382 Scalable Option Learning in High-Throughput Environments
+0.9359 Ecole: A Gym-like Library for Machine Learning in Combinatorial Optimization Solvers
+0.9355 SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization
+0.9352 Multi-Agent Craftax: Benchmarking Open-Ended Multi-Agent Reinforcement Learning at the Hyperscale
+0.9332 Explainable Reinforcement Learning for Formula One Race Strategy
+RRF (k=60)
+0.0164 Scalable Option Learning in High-Throughput Environments
+0.0164 IsoBN: Fine-Tuning BERT with Isotropic Batch Normalization
+0.0161 On the Evolution of Syntactic Information Encoded by BERT's Contextualized Representations
+0.0161 Ecole: A Gym-like Library for Machine Learning in Combinatorial Optimization Solvers
+0.0159 SOCIA-EVO: Automated Simulator Construction via Dual-Anchored Bi-Level Optimization
+Рядки при k=60 і k=1: 1322 4851 5953 7714 247
+
+Yann LeCun convolutional networks
+BM25
+23.1114 Introduction to Latent Variable Energy-Based Models: A Path Towards Autonomous Machine Intelligence
+18.1989 Unlocking the Wisdom of Large Language Models: An Introduction to The Path to Artificial General Intelligence
+8.8933 Quaternion-Valued Convolutional Neural Network Applied for Acute Lymphoblastic Leukemia Diagnosis
+8.6614 Affine Invariance in Continuous-Domain Convolutional Neural Networks
+8.3592 Indirect Adversarial Attacks via Poisoning Neighbors for Graph Convolutional Networks
+Pinecone (cosine)
+0.9470 Grouping Capsules Based Different Types
+0.9452 Residual CNDS
+0.9413 Activator: GLU Activation Function as the Core Component of a Vision Transformer
+0.9413 How far can we go without convolution: Improving fully-connected networks
+0.9411 CNN Is All You Need
+RRF (k=60)
+0.0164 Grouping Capsules Based Different Types
+0.0164 Introduction to Latent Variable Energy-Based Models: A Path Towards Autonomous Machine Intelligence
+0.0161 Residual CNDS
+0.0161 Unlocking the Wisdom of Large Language Models: An Introduction to The Path to Artificial General Intelligence
+0.0159 Quaternion-Valued Convolutional Neural Network Applied for Acute Lymphoblastic Leukemia Diagnosis
+Рядки при k=60 і k=1: 3675 7523 738 4273 2260
+
+making computers understand human emotions from text
+BM25
+20.5150 A computational model implementing subjectivity with the 'Room Theory'. The case of detecting Emotion from Text
+16.3008 Emotion Experience, Expression, and Perception: Emotion Analysis on Multimodal Social Media Posts
+15.9787 Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group
+14.8384 A cross-corpus study on speech emotion recognition
+14.6378 Generating Hierarchical Explanations on Text Classification via Feature Interaction Detection
+Pinecone (cosine)
+0.9433 A computational model implementing subjectivity with the 'Room Theory'. The case of detecting Emotion from Text
+0.9403 Emotion Experience, Expression, and Perception: Emotion Analysis on Multimodal Social Media Posts
+0.9376 XED: A Multilingual Dataset for Sentiment Analysis and Emotion Detection
+0.9373 Multi-Modal Sentiment Analysis with Dynamic Attention Fusion
+0.9366 Rationale-Guided Learning for Multimodal Emotion Recognition
+RRF (k=60)
+0.0328 A computational model implementing subjectivity with the 'Room Theory'. The case of detecting Emotion from Text
+0.0323 Emotion Experience, Expression, and Perception: Emotion Analysis on Multimodal Social Media Posts
+0.0301 A cross-corpus study on speech emotion recognition
+0.0159 Women in ISIS Propaganda: A Natural Language Processing Analysis of Topics and Emotions in a Comparison with Mainstream Religious Group
+0.0159 XED: A Multilingual Dataset for Sentiment Analysis and Emotion Detection
+Рядки при k=60 і k=1: 9297 5241 9447 375 9360

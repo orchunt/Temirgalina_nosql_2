@@ -1,0 +1,126 @@
+======================================================================
+1. Семантичний пошук: "teaching machines to recognize objects in pictures"
+======================================================================
+1. [score=0.9141] A Survey on Neural-symbolic Learning Systems
+   cs.LG, 2021
+   In recent years, neural systems have demonstrated highly effective learning ability and superior perception intelligence. However, they have been found to lack effective reasoning and cognitive abilit...
+2. [score=0.9113] Semiotics Networks Representing Perceptual Inference
+   cs.AI, 2023
+   Every day, humans perceive objects and communicate these perceptions through various channels. In this paper, we present a computational model designed to track and simulate the perception of objects,...
+3. [score=0.9106] Deep Learning Image Recognition for Non-images
+   cs.LG, 2021
+   Powerful deep learning algorithms open an opportunity for solving non-image Machine Learning (ML) problems by transforming these problems to into the image recognition problems. The CPC-R algorithm pr...
+4. [score=0.9099] Transfer Learning for Illustration Classification
+   cs.CV, 2018
+   The field of image classification has shown an outstanding success thanks to the development of deep learning techniques. Despite the great performance obtained, most of the work has focused on natura...
+5. [score=0.9094] Video Object Segmentation using Teacher-Student Adaptation in a Human Robot Interaction (HRI) Setting
+   cs.CV, 2018
+   Video object segmentation is an essential task in robot manipulation to facilitate grasping and learning affordances. Incremental learning is important for robotics in unstructured environments, since...
+
+======================================================================
+2A. "reinforcement learning": year >= 2022, category = cs.LG
+======================================================================
+1. [score=0.9698] Reinforcement Learning Algorithms: An Overview and Classification
+   cs.LG, 2022
+   The desire to make applications and machines more intelligent and the aspiration to enable their operation without human interaction have been driving innovations
+ in neural networks, deep learning, an...
+2. [score=0.9642] NARS vs. Reinforcement learning: ONA vs. Q-Learning
+   cs.LG, 2022
+   One of the realistic scenarios is taking a sequence of optimal actions to do a task. Reinforcement learning is the most well-known approach to deal with this kind
+ of task in the machine learning commu...
+3. [score=0.9621] Effective Reward Specification in Deep Reinforcement Learning
+   cs.LG, 2024
+   In the last decade, Deep Reinforcement Learning has evolved into a powerful tool for complex sequential decision-making problems. It combines deep learning's proficiency in processing rich input signa...
+4. [score=0.9527] A Robust Policy Bootstrapping Algorithm for Multi-objective Reinforcement Learning in Non-stationary Environments
+   cs.LG, 2023
+   Multi-objective Markov decision processes are a special kind of multi-objective optimization problem that involves sequential decision making while satisfying the
+ Markov property of stochastic process...
+5. [score=0.9527] Reactive Exploration to Cope with Non-Stationarity in Lifelong Reinforcement Learning
+   cs.LG, 2022
+   In lifelong learning, an agent learns throughout its entire life without resets, in a constantly changing environment, as we humans do. Consequently, lifelong learning comes with a plethora of researc...
+
+======================================================================
+2B. "reinforcement learning": year < 2015, будь-яка категорія
+======================================================================
+1. [score=0.9597] Reinforcement Learning via AIXI Approximation
+   cs.LG, 2010
+   This paper introduces a principled approach for the design of a scalable general reinforcement learning agent. This approach is based on a direct approximation of
+ AIXI, a Bayesian optimality notion fo...
+2. [score=0.9424] Accelerating Reinforcement Learning by Composing Solutions of Automatically Identified Subtasks
+   cs.AI, 2011
+   This paper discusses a system that accelerates reinforcement learning by using transfer from related tasks. Without such transfer, even if two tasks are very similar at some abstract level, an extensi...
+3. [score=0.9089] A Survey of Algorithms and Analysis for Adaptive Online Learning
+   cs.LG, 2014
+   We present tools for the analysis of Follow-The-Regularized-Leader (FTRL), Dual Averaging, and Mirror Descent algorithms when the regularizer (equivalently, prox-function or learning rate schedule) is...
+4. [score=0.9080] Value-Directed Sampling Methods for POMDPs
+   cs.AI, 2013
+   We consider the problem of approximate belief-state monitoring using particle filtering for the purposes of implementing a policy for a partially-observable Markov decision process (POMDP). While part...
+5. [score=0.9069] Towards Distribution-Free Multi-Armed Bandits with Combinatorial Strategies
+   cs.LG, 2013
+   In this paper we study a generalized version of classical multi-armed bandits (MABs) problem by allowing for arbitrary constraints on constituent bandits at each decision point. The motivation of this...
+
+Порівняння видачі A і B:
+   A: роки 2022–2024, категорії ['cs.LG']
+   B: роки 2010–2014, категорії ['cs.AI', 'cs.LG']
+   Спільних статей у топ-5: 0
+
+======================================================================
+3. Порівняння метрик на локальних ембеддингах: "teaching machines to recognize objects in pictures"
+======================================================================
+
+--- Cosine similarity ---
+1. [0.9140] A Survey on Neural-symbolic Learning Systems
+   cs.LG, 2021
+   In recent years, neural systems have demonstrated highly effective learning ability and superior perception intelligence. However, they have been found to lack effective reasoning and cognitive abilit...
+2. [0.9113] Semiotics Networks Representing Perceptual Inference
+   cs.AI, 2023
+   Every day, humans perceive objects and communicate these perceptions through various channels. In this paper, we present a computational model designed to track and simulate the perception of objects,...
+3. [0.9106] Deep Learning Image Recognition for Non-images
+   cs.LG, 2021
+   Powerful deep learning algorithms open an opportunity for solving non-image Machine Learning (ML) problems by transforming these problems to into the image recognition problems. The CPC-R algorithm pr...
+4. [0.9100] Transfer Learning for Illustration Classification
+   cs.CV, 2018
+   The field of image classification has shown an outstanding success thanks to the development of deep learning techniques. Despite the great performance obtained, most of the work has focused on natura...
+5. [0.9094] Video Object Segmentation using Teacher-Student Adaptation in a Human Robot Interaction (HRI) Setting
+   cs.CV, 2018
+   Video object segmentation is an essential task in robot manipulation to facilitate grasping and learning affordances. Incremental learning is important for robotics in unstructured environments, since...
+
+--- Dot product ---
+1. [0.9140] A Survey on Neural-symbolic Learning Systems
+   cs.LG, 2021
+   In recent years, neural systems have demonstrated highly effective learning ability and superior perception intelligence. However, they have been found to lack effective reasoning and cognitive abilit...
+2. [0.9113] Semiotics Networks Representing Perceptual Inference
+   cs.AI, 2023
+   Every day, humans perceive objects and communicate these perceptions through various channels. In this paper, we present a computational model designed to track and simulate the perception of objects,...
+3. [0.9106] Deep Learning Image Recognition for Non-images
+   cs.LG, 2021
+   Powerful deep learning algorithms open an opportunity for solving non-image Machine Learning (ML) problems by transforming these problems to into the image recognition problems. The CPC-R algorithm pr...
+4. [0.9100] Transfer Learning for Illustration Classification
+   cs.CV, 2018
+   The field of image classification has shown an outstanding success thanks to the development of deep learning techniques. Despite the great performance obtained, most of the work has focused on natura...
+5. [0.9094] Video Object Segmentation using Teacher-Student Adaptation in a Human Robot Interaction (HRI) Setting
+   cs.CV, 2018
+   Video object segmentation is an essential task in robot manipulation to facilitate grasping and learning affordances. Incremental learning is important for robotics in unstructured environments, since...
+
+--- L2-distance ---
+1. [0.4146] A Survey on Neural-symbolic Learning Systems
+   cs.LG, 2021
+   In recent years, neural systems have demonstrated highly effective learning ability and superior perception intelligence. However, they have been found to lack effective reasoning and cognitive abilit...
+2. [0.4211] Semiotics Networks Representing Perceptual Inference
+   cs.AI, 2023
+   Every day, humans perceive objects and communicate these perceptions through various channels. In this paper, we present a computational model designed to track and simulate the perception of objects,...
+3. [0.4228] Deep Learning Image Recognition for Non-images
+   cs.LG, 2021
+   Powerful deep learning algorithms open an opportunity for solving non-image Machine Learning (ML) problems by transforming these problems to into the image recognition problems. The CPC-R algorithm pr...
+4. [0.4243] Transfer Learning for Illustration Classification
+   cs.CV, 2018
+   The field of image classification has shown an outstanding success thanks to the development of deep learning techniques. Despite the great performance obtained, most of the work has focused on natura...
+5. [0.4257] Video Object Segmentation using Teacher-Student Adaptation in a Human Robot Interaction (HRI) Setting
+   cs.CV, 2018
+   Video object segmentation is an essential task in robot manipulation to facilitate grasping and learning affordances. Incremental learning is important for robotics in unstructured environments, since...
+
+Підсумок:
+   топ-5 cosine == dot product: True
+   топ-5 cosine == L2:          True
+   топ-5 cosine (локально) == Pinecone: True
+   max |L2^2 - (2 - 2*cos)|: 1.01e-06
